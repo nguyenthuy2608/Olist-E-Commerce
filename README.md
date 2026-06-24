@@ -35,9 +35,9 @@ Chuẩn bị một bản báo cáo về việc <mark>xác định các phân kh�
 * Thuật toán tối ưu: Áp dụng phương pháp phân cụm **K-Means Clustering**.
 * Xác định số cụm tối ưu: Sử dụng kết hợp Phương pháp đường cùi chỏ **(Elbow Method) và Chỉ số Calinski harabasz** để xác định số lượng phân khúc tối ưu nhất cho hoạt động kinh doanh (chọn K=4 cụm).
 
-![alt text](image-1.png)
+![alt text](figures/image-1.png)
 
-![alt text](image.png)
+![alt text](figures/image.png)
 
 * Lưu trữ nhãn phân cụm vào tập dữ liệu gốc để phục vụ làm Dashboard Power BI.
 
@@ -60,15 +60,15 @@ Chuẩn bị một bản báo cáo về việc <mark>xác định các phân kh�
 ## **5.📊 Dashboard Power BI**
 **Page 1: Executive Overview Dashboard**
 
-![alt text](<page 1.png>)
+![alt text](<figures/page 1.png>)
 
 **Page 2: Product Performance Dashboard**
 
-![alt text](<page 2.png>)
+![alt text](<figures/page 2.png>)
 
 **Page 3: Customer Segmentation Dashboard**
 
-![alt text](<page 3.png>)
+![alt text](<figures/page 3.png>)
 
 ## 📁 Các file có trong dự án này
 
